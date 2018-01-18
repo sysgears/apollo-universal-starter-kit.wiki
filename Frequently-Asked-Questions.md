@@ -1,5 +1,5 @@
 # Frequently Asked Questions
-**How do you specify a custom graphql backend?**
+**How do you specify a custom GraphQL backend?**
 
 Specify the URL in `.spinrc.json` -> `options` -> `backendUrl`
 
