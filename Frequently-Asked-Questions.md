@@ -7,3 +7,11 @@ You will still need to run the backend provided by the kit, it will do server si
 If you don't want to use kit's backend at all - turn off server side rendering set `.spinrc.js` -> `options` -> `ssr` to `false`
 
 Reference: [#585](https://github.com/sysgears/apollo-universal-starter-kit/issues/585)
+
+**How do you add a different Database?**
+
+This will depend a lot on the way your database handles connections. Automatically almost all databases that use SQL are supported via Knex (Postgres, MSSQL, MySQL, MariaDB, SQLite3, and Oracle).
+
+As Victor Vlasenko told - this kit is database-agnostic. Other types you can add if they support a JS client. This way you can create a simple connector and export it normally in place of the Knex connector.
+
+Reference: [#525](https://github.com/sysgears/apollo-universal-starter-kit/issues/525)
