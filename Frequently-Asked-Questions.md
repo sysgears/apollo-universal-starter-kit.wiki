@@ -15,3 +15,11 @@ This will depend a lot on the way your database handles connections. Automatical
 As Victor Vlasenko told - this kit is database-agnostic. Other types you can add if they support a JS client. This way you can create a simple connector and export it normally in place of the Knex connector.
 
 Reference: [#525](https://github.com/sysgears/apollo-universal-starter-kit/issues/525)
+
+**How do I enable Facebook and Google OAuth for logins?**
+
+Enable the features in config/user.js
+
+**How do I set up environment variables for development work?**
+
+Add them to packages/server/.env
