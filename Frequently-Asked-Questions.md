@@ -23,3 +23,15 @@ Enable the features in config/user.js
 **How do I set up environment variables for development work?**
 
 Add them to packages/server/.env
+
+**How to add a support for a custom domain name in the local dev environment?**
+
+Add this setting into `.sprinjs` file under `options` section
+
+```
+webpackConfig: {
+      devServer: {
+        public: 'localhost.host'
+      }
+    }
+```
