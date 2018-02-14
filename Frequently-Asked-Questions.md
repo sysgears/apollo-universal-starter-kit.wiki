@@ -26,7 +26,11 @@ Add them to packages/server/.env
 
 **How to add a support for a custom domain name in the local dev environment?**
 
-Add this setting into `/packages/client/.sprinjs` file under `options` section
+First, modify the host file in the following way:
+
+`127.0.0.1    localhost.host`
+
+Then, add this setting into `/packages/client/.sprinjs` file under `options` section
 
 ```
 webpackConfig: {
