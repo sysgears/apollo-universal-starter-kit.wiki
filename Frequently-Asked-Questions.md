@@ -1,4 +1,3 @@
-# Frequently Asked Questions
 ## How do I specify a custom GraphQL backend?
 
 Specify the URL in `.spinrc.js` -> `__BACKEND_URL__`
@@ -43,7 +42,7 @@ webpackConfig: {
 
 The starter kit uses Webpack to build the code for each of the platforms: `server`, `web`, `android`, `ios`. It uses [`resolve.extensions`](https://webpack.js.org/configuration/resolve/#resolve-extensions) Webpack property to figure out which file should be used while generating platform bundle in case if there are many files with the same name but different extensions, for example `storage.js`, `storage.native.jsx`, `storage.web.jsx`. 
 
-The `resolve.extensions` used for different platforms are as follows:
+The `resolve.extensions` value for each platform is:
 
 |Platform|`resolve.extensions`|
 |--------|--------------------|
