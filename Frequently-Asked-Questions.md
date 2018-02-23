@@ -1,5 +1,5 @@
 # Frequently Asked Questions
-**How do you specify a custom GraphQL backend?**
+## How do I specify a custom GraphQL backend?
 
 Specify the URL in `.spinrc.js` -> `__BACKEND_URL__`
 
@@ -8,7 +8,7 @@ If you don't want to use kit's backend at all - turn off server side rendering s
 
 Reference: [#585](https://github.com/sysgears/apollo-universal-starter-kit/issues/585)
 
-**How do you add a different Database?**
+## How do I add a different Database?
 
 This will depend a lot on the way your database handles connections. Automatically almost all databases that use SQL are supported via Knex (Postgres, MSSQL, MySQL, MariaDB, SQLite3, and Oracle).
 
@@ -16,15 +16,15 @@ As Victor Vlasenko told - this kit is database-agnostic. Other types you can add
 
 Reference: [#525](https://github.com/sysgears/apollo-universal-starter-kit/issues/525)
 
-**How do I enable Facebook and Google OAuth for logins?**
+## How do I enable Facebook and Google OAuth for logins?
 
 Enable the features in config/user.js
 
-**How do I set up environment variables for development work?**
+## How do I set up environment variables for development work?
 
 Add them to packages/server/.env
 
-**How to add a support for a custom domain name in the local dev environment?**
+## How to add a support for a custom domain name in the local dev environment?
 
 First, modify the host file in the following way:
 
@@ -39,3 +39,15 @@ webpackConfig: {
       }
     }
 ```
+## What are different extensions `.web.js`, `.native.js` in source filenames used for?
+
+The starter kit uses Webpack to build the code for each of the platforms: `server`, `web`, `android`, `ios`. It uses [`resolve.extensions`](https://webpack.js.org/configuration/resolve/#resolve-extensions) Webpack property to figure out which file should be used while generating platform bundle in case if there are many files with the same name but different extensions, for example `storage.js`, `storage.native.jsx`, `storage.web.jsx`. 
+
+The `resolve.extensions` used for different platforms are as follows:
+
+|Platform|`resolve.extensions`|
+|--------|--------------------|
+|server|`.web.tsx`, `.web.jsx`, `.web.ts`, `.web.js`, `.tsx`, `.jsx`, `.ts`, `.js`, `.json`|
+|web|`.web.tsx`, `.web.jsx`, `.web.ts`, `.web.js`, `.tsx`, `.jsx`, `.ts`, `.js`, `.json`|
+|ios|`.ios.tsx`, `.ios.jsx`, `.ios.ts`, `.ios.js`, `.native.tsx`, `.native.jsx`, `.native.ts`, `.native.js`, `.tsx`, `.jsx`, `.ts`, `.js`, `.json`|
+|android|`.android.tsx`, `.android.jsx`, `.android.ts`, `.android.js`, `.native.tsx`, `.native.jsx`, `.native.ts`, `.native.js`, `.tsx`, `.jsx`, `.ts`, `.js`, `.json`|
