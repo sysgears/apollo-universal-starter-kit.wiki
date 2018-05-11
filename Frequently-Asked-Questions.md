@@ -50,3 +50,7 @@ The `resolve.extensions` value for each platform is:
 |web|`.web.tsx`, `.web.jsx`, `.web.ts`, `.web.js`, `.tsx`, `.jsx`, `.ts`, `.js`, `.json`|
 |ios|`.ios.tsx`, `.ios.jsx`, `.ios.ts`, `.ios.js`, `.native.tsx`, `.native.jsx`, `.native.ts`, `.native.js`, `.tsx`, `.jsx`, `.ts`, `.js`, `.json`|
 |android|`.android.tsx`, `.android.jsx`, `.android.ts`, `.android.js`, `.native.tsx`, `.native.jsx`, `.native.ts`, `.native.js`, `.tsx`, `.jsx`, `.ts`, `.js`, `.json`|
+
+## Keeping your project up to date with latest changes
+Best way of keeping your project up to date is to configure a remote that points to the upstream of this repository. (https://help.github.com/articles/configuring-a-remote-for-a-fork/) That way you can easily pull in latest changes made to this kit. (https://help.github.com/articles/syncing-a-fork/)
+If you intend to make significant changes to existing modules and plan keeping your project up to date, we suggest you copy and rename the modules, to limit the amount of merge conflicts to a minimum.
