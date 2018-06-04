@@ -1,3 +1,8 @@
+## How do I create a kit-based project without forking on GitHub and still be able to receive updates?
+You should init a new git repo, then add the kit as remote upstream, then do `git merge upstream/stable` when you are in `master` branch of your project
+https://help.github.com/articles/syncing-a-fork/
+Whenever you want to receive updates - do `git fetch upstream` and then `git merge upstream/stable` when you are in `master` branch of your project.
+
 ## How do I specify a custom GraphQL backend?
 
 Specify the URL in `.spinrc.js` -> `__BACKEND_URL__`
