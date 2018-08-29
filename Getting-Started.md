@@ -3,7 +3,7 @@
 In this section, you'll install Apollo Universal Starter Kit on your development machine and run the project for web or mobile development.
 
 * For the list of technologies that were used in this starter kit, consult [README.md]
-* For the list of available features, consult the [Features and Modules Wiki section]()
+* For the list of available features, consult the [Features and Modules] Wiki section
 
 Follow the links below to read the installation sections you may be interested in:
 
@@ -360,3 +360,4 @@ config.options.defines.__WEBSITE_URL__ = '"https://<AppName>.herokuapp.com"';
 [the Expo documentation]: https://docs.expo.io/versions/latest/
 [Deploying a Node.js app]: https://devcenter.heroku.com/articles/getting-started-with-nodejs_
 [Dashboard]: https://dashboard.heroku.com/apps
+[Features and Modules]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Features-and-Modules
