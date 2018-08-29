@@ -41,7 +41,7 @@ In this review, you can find information about all the features and implemented 
 
 * **[Webpack] and [Expo] for Mobile Front End**
 
-  To ensure that the code can be shared among all the packages (server, web, and mobile), we set up Webpack to build React Native JavaScript bundles with the help of [Haul]. The created React Native bundles use [Expo], which allows you not to use additional tools for compiling the native code. Consequently, it's simpler to develop native mobile applications with this starter kit.
+  To ensure that the code can be shared among all the packages (server, web, and mobile), we set up Webpack to build React Native JavaScript bundles with the help of [Haul]. The created React Native bundles use Expo, which allows you not to use additional tools for compiling the native code. Consequently, it's simpler to develop native mobile applications with this starter kit.
 
 * **Hot Code Reload and Live Code Reload**
 
@@ -106,6 +106,7 @@ In this review, you can find information about all the features and implemented 
 [graphql]: http://graphql.org
 [react 16]: https://facebook.github.io/react
 [react hot loader v3]: https://github.com/gaearon/react-hot-loader
+[expo]: https://expo.io
 [redux]: http://redux.js.org
 [reduxform]: http://redux-form.com
 [express]: http://expressjs.com
@@ -133,7 +134,6 @@ In this review, you can find information about all the features and implemented 
 [typescript]: https://www.typescriptlang.org
 [i18next]: https://www.i18next.com
 [Stripe]: https://stripe.com
-[sysgears inc]: http://sysgears.com
 [subscription module]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/packages/client/src/modules/subscription/README.md
 [managing application styles]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Configuring-Apollo-Starter-Kit#managing-application-styles
 [configuring apollo starter kit]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Configuring-Apollo-Starter-Kit#changing-other-spinjs-configurations
