@@ -49,12 +49,12 @@ To learn more about Apollo Universal Starter Kit features, consult the [dedicate
 [Running the Starter Kit in a Mobile Simulator]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Getting-Started#running-the-starter-kit-in-a-mobile-simulator
 [Running Apollo Universal Starter Kit with Docker]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Getting-Started#running-apollo-universal-starter-kit-with-docker
 [Deploying Apollo Starter Kit App to Production]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Getting-Started#deploying-apollo-starter-kit-application-to-production
-[Configuring Apollo Universal Starter Kit]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Configuring-Apollo-Starter-Kit
-[Configuring Your Project with SpinJS]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Configuring-Apollo-Starter-Kit#configuring-your-project-with-spinjs
-[Choosing the Platform]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Configuring-Apollo-Starter-Kit#choosing-the-platform
-[Changing Other SpinJS Configurations]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Configuring-Apollo-Starter-Kit#changing-other-spinjs-configurations
-[Debugging GraphQL and SQL]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Configuring-Apollo-Starter-Kit#debugging-graphql-and-sql
-[Managing Application Styles]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Configuring-Apollo-Starter-Kit#managing-application-styles
+[Configuring Apollo Universal Starter Kit]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Configuring-Starter-Kit
+[Configuring Your Project with SpinJS]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Configuring-Starter-Kit#configuring-your-project-with-spinjs
+[Choosing the Platform]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Configuring-Starter-Kit#choosing-the-platform
+[Changing Other SpinJS Configurations]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Configuring-Starter-Kit#changing-other-spinjs-configurations
+[Debugging GraphQL and SQL]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Configuring-Starter-Kit#debugging-graphql-and-sql
+[Managing Application Styles]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Configuring-Starter-Kit#managing-application-styles
 [Writing the Code]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Writing-the-Code
 [Apollo Universal Starter Kit CLI: Scaffolding Feature Modules]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Apollo-Starter-Kit-CLI
 [Scaffolding Feature Modules with a Custom CLI]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Apollo-Starter-Kit-CLI#scaffolding-feature-modules-with-a-custom-cli
