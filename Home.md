@@ -16,3 +16,5 @@ Universal Starter Kit.
 * [Writing the Code](https://github.com/sysgears/apollo-universal-starter-kit/wiki/Writing-the-Code)
 * [Apollo Universal Starter Kit CLI: Scaffolding Feature Modules](https://github.com/sysgears/apollo-universal-starter-kit/wiki/Apollo-Starter-Kit-CLI)
 * [Available Scripts](https://github.com/sysgears/apollo-universal-starter-kit/wiki/Available-Scripts)
+
+[getting started]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Getting-Started
