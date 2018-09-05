@@ -19,4 +19,4 @@ Universal Starter Kit.
 * [Available Scripts](https://github.com/sysgears/apollo-universal-starter-kit/wiki/Available-Scripts)
 
 [getting started]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Getting-Started
-[installing and running]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Getting-Started#installing-and-running-apollo-universal-starter-kit
+[installing and running apollo universal starter kit]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Getting-Started#installing-and-running-apollo-universal-starter-kit
