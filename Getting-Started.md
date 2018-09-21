@@ -358,6 +358,6 @@ config.options.defines.__WEBSITE_URL__ = '"https://<AppName>.herokuapp.com"';
 [android studio]: https://developer.android.com/studio/
 [README.md]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/README.md
 [the Expo documentation]: https://docs.expo.io/versions/latest/
-[Deploying a Node.js app]: https://devcenter.heroku.com/articles/getting-started-with-nodejs_
+[Deploying a Node.js app]: https://devcenter.heroku.com/articles/getting-started-with-nodejs
 [Dashboard]: https://dashboard.heroku.com/apps
 [Features and Modules]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Features-and-Modules
