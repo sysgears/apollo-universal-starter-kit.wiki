@@ -41,10 +41,10 @@ Runs the app in development mode and watches the changes made to the code using 
 
 Runs the `exp` Expo command.
 
-**NOTE**: Apollo Universal Starter Kit uses the `exp` command, not the [`expo` command] that was recently suggested 
+**NOTE**: Apollo Universal Starter Kit uses the `exp` command, not the [`expo`] command that was recently suggested 
 for use by Expo. Currently, Expo allows you to use both `exp` and `expo`, but **the starter kit supports only `exp`**! 
 
-The command `yarn exp` is a wrapper around the `exp` command from the Expo SDK. The `exp` command in the starter kit is 
+In the starter kit, the command `yarn exp` is a wrapper around the `exp` command from the Expo SDK. The `exp` command in the starter kit is 
 in fact run by the [SpinJS] library, which creates the React Native app builds using [webpack] and [Haul CLI] 
 **instead** of the Metro bundler created by Facebook specifically to compile the React Native apps.
 
@@ -143,7 +143,8 @@ generation of the plan is located in `config/stripe/subscription.js`.
 [cli guide]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Apollo-Starter-Kit-CLI
 [spinjs]: https://github.com/sysgears/spinjs
 [webpack]: https://webpack.js.org/
-[`expo` command]: https://docs.expo.io/versions/latest/workflow/expo-cli
+[haul cli]: https://github.com/callstack/haul
+[`expo`]: https://docs.expo.io/versions/latest/workflow/expo-cli
 [expo cli documentation]: https://docs.expo.io/versions/latest/workflow/expo-cli
 [esLint]: https://eslint.org/
 [tslint]: https://palantir.github.io/tslint/ 
