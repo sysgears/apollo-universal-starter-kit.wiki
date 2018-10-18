@@ -18,8 +18,7 @@ npm run build
 
 ## Global Scripts in `root/package.json`
 
-**NOTE**: Most Yarn scripts in `apollo-universal-starter-kit/package.json` run with [Lerna], which enables us to 
-simultaneously run the same Yarn scripts for all the packages &ndash; client, server, and mobile.
+**NOTE**: Most scripts in `apollo-universal-starter-kit/package.json` run with [Lerna], a tool that enables us to simultaneously run the same scripts for all the packages &ndash; client, server, and mobile.
 
 ### `yarn build`
 
@@ -28,7 +27,7 @@ directories for the server, client, and mobile applications respectively.
 
 ### `yarn clean`
 
-Removes the compiled production application files from the `build/` folders for the server, client, and mobile packages.
+Removes the compiled production application files from the `packages/server/build`, `packages/client/build`, and `packages/mobile/build` folders.
 
 ### `yarn start`
 
@@ -140,6 +139,7 @@ issue was found) will be shown in the console.
 Generates the Stripe plan for the payment module in Apollo Starter Kit. The default Stripe configuration used for 
 generation of the plan is located in `config/stripe/subscription.js`.
 
+[lerna]: https://github.com/lerna/lerna
 [cli guide]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Apollo-Starter-Kit-CLI
 [spinjs]: https://github.com/sysgears/spinjs
 [webpack]: https://webpack.js.org/
