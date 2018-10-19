@@ -37,13 +37,15 @@ cd apollo-universal-starter-kit
 
 ```bash
 yarn
-```
 
-Or run:
+**NOTE**: Apollo Starter Kit uses Yarn's special feature to handle the package architecture &ndash; workspaces. Using 
+Yarn workspaces allows us to install all the dependencies that are listed in the root `package.json` as well as the 
+dependencies in `packages/client/package.json`, `packages/server/package.json`, and `packages/mobile/package.json` from 
+the root directory. 
 
-```bash
-npm install
-```
+Managing packages architecture this way isn't possible with NPM, which is why we advise using NPM to install the 
+dependencies. Otherwise, you'll have to install the dependencies separately from each package &ndash; client, server, 
+and `mobile` &ndash; to be able to run the project. 
 
 4. Seed sample data to the database. The command below will create new tables with sample data in SQLite:
 
