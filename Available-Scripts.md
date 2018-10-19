@@ -40,6 +40,29 @@ browser. The application code is minified and optimized to ensure the best perfo
 
 Runs the app in development mode and watches the changes made to the code using hot code reload.
 
+### `yarn cli`
+
+Runs the Apollo Universal Starter Kit built-in command line interface (CLI). The CLI is currently used for scaffolding 
+and deleting Apollo Starter Kit modules. Consult the [CLI guide] for more information about `yarn cli`.
+
+### `yarn stripe:setup`
+
+Generates the Stripe plan for the payment module in Apollo Starter Kit. The default Stripe configuration used for 
+generation of the plan is located in `config/stripe/subscription.js`.
+
+### `yarn seed`
+
+Seeds the sample data to the SQLite database. You can use the `yarn seed --prod` command for production mode.
+
+### `yarn migrate`
+
+Migrates the sample database. The command updates the database according to the latest migrations.
+
+### `yarn rollback`
+
+Rolls back the sample database to the previous state. The command simply cancels the last migration created with 
+`yarn migrate`.
+
 ### `yarn exp`
 
 Runs the `exp` Expo command.
@@ -99,30 +122,12 @@ developers. The errors are automatically fixed if possible.
 Runs the static code checks using [TSLint] for TypeScript (the `.ts` and `.tsx` files) to find any errors made by 
 developers. The errors are automatically fixed if possible.
 
-### `yarn seed`
-
-Seeds the sample data to the SQLite database. You can use the `yarn seed --prod` command for production mode.
-
-### `yarn migrate`
-
-Migrates the sample database. The command updates the database according to the latest migrations.
-
-### `yarn rollback`
-
-Rolls back the sample database to the previous state. The command simply cancels the last migration created with 
-`yarn migrate`.
-
 ### `yarn heroku-postbuild`
 
 Runs various commands specific for Heroku for Apollo Starter Kit client, server, and mobile packages.
 Once you publish your application on Heroku, this command will run `yarn build` for the client, server, and mobile 
 packages. For example, after you build the project for Heroku, this command will publish the mobile app: It'll run 
 `exp publish`, then log in to Expo, compile the mobile builds and publish them on Expo.
-
-### `yarn cli`
-
-Runs the Apollo Universal Starter Kit built-in command line interface (CLI). The CLI is currently used for scaffolding 
-and deleting Apollo Starter Kit modules. Consult the [CLI guide] for more information about `yarn cli`.
 
 ### `yarn precommit`
 
@@ -137,11 +142,6 @@ the files are fixed, the file is committed to Git. During the checks, the code i
 
 When formatting the code isn't possible, however, the changes won't be committed, and the issues (the files and the 
 lines where issues were found) will be shown in the console.
-
-### `yarn stripe:setup`
-
-Generates the Stripe plan for the payment module in Apollo Starter Kit. The default Stripe configuration used for 
-generation of the plan is located in `config/stripe/subscription.js`.
 
 [lerna]: https://github.com/lerna/lerna
 [`expo`]: https://docs.expo.io/versions/latest/workflow/expo-cli
