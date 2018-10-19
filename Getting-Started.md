@@ -37,6 +37,7 @@ cd apollo-universal-starter-kit
 
 ```bash
 yarn
+```
 
 **NOTE**: Apollo Starter Kit uses Yarn's special feature to handle the package architecture &ndash; workspaces. Using 
 Yarn workspaces allows us to install all the dependencies that are listed in the root `package.json` as well as the 
