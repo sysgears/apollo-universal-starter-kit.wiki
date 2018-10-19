@@ -99,14 +99,14 @@ Runs the unit tests with Mocha and the static code checking with TSLint and ESLi
 
 ### `yarn tests`
 
-Runs the unit tests with Mocha and waits until all the tests are executed. Your default browser will open with the test 
-results.
+Runs the unit tests with Mocha and waits until all the tests are executed. The test results will be shown in the 
+console.
 
 ### `yarn tests:watch` 
 
 Runs the unit tests with Mocha, waits until they're executed, and automatically watches the changes to the tests or 
 application code. Once the changes are made, the tests will re-run (one or more tests will be executed again depending
-on how many changes you made).
+on how many changes you've made).
 
 ### `yarn lint`
 
