@@ -48,10 +48,10 @@ Done in 0.94s.
 You can generate a feature module using the following command:
 
 ```bash
-yarn cli addmodule Cucumber
+yarn cli addmodule Order
 ```
 
-The `addmodule` command will create all the files for a new application module `Cucumber` for both the client and the 
+The `addmodule` command will create all the files for a new application module `Order` for both the client and the 
 server applications. Note that `addmodule` (unlike [`addcrud`](#creating-crud-modules-with-addcrud)) only creates 
 _empty files without the actual implementation_ of the CREATE, READ, UPDATE, and DELETE (CRUD) functionality.
 
@@ -60,7 +60,7 @@ You'll see the following output after the generation of the module is completed:
 ```bash
 # The output
 yarn run v1.9.4
-$ node tools/cli addmodule Cucumber
+$ node tools/cli addmodule Order
 Copying client files…
 ✔ The client files have been copied!
 ✔ Module for client successfully created!
@@ -70,31 +70,31 @@ Copying server files…
 Done in 11.15s.
 ```
 
-The CLI will generate the following files for the server under the directory `packages/server/src/modules/Cucumber/`:
+The CLI will generate the following files for the server under the directory `packages/server/src/modules/Order/`:
 
 ```
-Cucumber in packages/server/src/modules/Cucumber
+packages/server/src/modules/Order/
 ├── __tests__
-    └── Cucumber.spec.ts           # a simple test
+    └── Order.spec.ts              # a simple test
 ├── index.ts                       # a basic file with imported schema, resolvers, and global Feature
-├── resolvers.ts                   # a GraphQL resolver
+├── resolvers.ts                   # GraphQL resolvers
 ├── schema.graphql                 # a GraphQL schema
 └── sql.ts                         # a Knex connector
 ```
 
-The CLI will generate the following files for the client under the directory `packages/client/src/modules/Cucumber/`:
+The CLI will generate the following files for the client under the directory `packages/client/src/modules/Order/`:
 
 ```
-Cucumber in packages/client/src/modules/Cucumber/
+packages/client/src/modules/Order/
 ├── __tests__
-    └── Cucumber.spec.ts                 # a simple test
+    └── Order.spec.ts                    # a simple test
 ├── components                           # basic components for the React Native app and for web app
-    ├── CucumberView.native.tsx          # a basic React Native View component
-    └── CucumberView.tsx                 # a basic web application View component
-├── containers                           # stores containers for the Cucumber
-    └── Cucumber.tsx                     # a basic container for CucumberView component
+    ├── OrderView.native.tsx             # a basic React Native View component
+    └── OrderView.tsx                    # a basic web application View component
+├── containers                           # stores containers for the Order
+    └── Order.tsx                        # a basic container for OrderView component
 ├── graphql                              # stores GraphQL queris
-    └── CucumberQuery.graphql            # a basic GraphQL query for Cucumber
+    └── OrderQuery.graphql               # a basic GraphQL query for Order
 ├── locales                              # default localizations
     ├── en                               # English localization
         └── translations.json            # JSON with English translations
@@ -117,7 +117,7 @@ You'll see the following confirmation in the command line:
 
 ```bash
 yarn run v1.9.4
-$ node tools/cli deletemodule Carrot
+$ node tools/cli deletemodule Order
 Deleting client files…
 ✔ Module for client successfully deleted!
 Deleting server files…
@@ -129,21 +129,28 @@ You can use this command to delete any standard module that Apollo Universal Sta
 
 ## Creating CRUD Modules with `addcrud`
 
-The `addcrud` command is similar to `addmodule` in that it also generates application modules. But there are two key differences: 
+The `addcrud` command generates application modules that are fully prepared to perform CRUD operations to help you 
+quickly start running GraphQL queries.
 
-* `addcrud` only generates the files for the **server** application
-* `addcrud` adds files with the implemented functionality for CRUD operations
+`addcrud` does the following:
 
-Create your module with `addcrud` this way:
+* It generates all the application module files: 
+  * A GraphQL schema, provides a root type for each kind of operation you can perform on the created module
+  * A domain schema, contains all the fields for new entity
+  * Resolvers, contain the queries, mutations, and subscriptions to perform CRUD operations for the entity
+* It creates the migrations (adds new tables) and seeds (adds the sample data) for the new entity you create
+* It creates the resolvers, a GraphQL schema, and a domain schema with the necessary code to perform CRUD operations
+
+You can generate a new application module with `addcrud` using the following command:
 
 ```bash
-yarn cli addcrud Tomato
+yarn cli addcrud Order
 ```
 
-You'll see the following output in the command line:
+The command line will show the following output:
 
 ```bash
-$ node tools/cli addcrud Tomato
+$ node tools/cli addcrud Order
 Copying server files…
 ✔ The server files have been copied!
 Copying database files...
@@ -152,30 +159,30 @@ Copying database files...
 Done in 1.86s.
 ```
 
-`addcrud` creates the following files for the new server module under `packages/server/src/modules/Tomato`:
+`addcrud` creates new server modules with the following structure under `packages/server/src/modules/ModuleName`:
 
 ```
-Tomato in packages/server/src/modules/Tomato
+packages/server/src/modules/Order
 ├── __tests__
-    └── Tomato.spec.ts          # a simple test
-├── index.ts                    # a basic file with imported schema, resolvers, and global Feature
-├── resolvers.ts                # a GraphQL resolver
+    └── Order.spec.ts           # a simple test
+├── index.ts                    # creates a new server module with the schema, entity, and resolvers
+├── resolvers.ts                # GraphQL resolvers
 ├── schema.graphql              # a GraphQL schema
-├── schema.js                   # a Domain Schema schema object
+├── schema.js                   # a Domain Schema entity
 └── sql.ts                      # a Knex connector
 ```
 
-As you can see, the structure of this server module is very similar to the module structure generated by 
-[`addmodule`](#basic-scaffolding-with-addmodule). The only difference is the new file `schema.js`, which contains an automatically generated schema to run CRUD operations against the database using Knex.js.
+Besides generating the actual module files, the `addcrud` command will also add a migration and a seed in the 
+`packages/server/src/database/migrations/` and `packages/server/src/database/seeds` directories respectively:
 
-Additionally, all the module files implement the CRUD functionality. To try out your newly created module with 
-`addcrud`, just run the Apollo Universal Starter Kit project with `yarn watch`, follow to GraphiQL, and run your 
-requests or mutations against the module.
+* `packages/server/src/database/migrations/1542808346607_ModuleName.js`
+* `packages/server/src/database/seeds/1542808346607_ModuleName.js`
 
-Besides generating the actual module files, the `addcrud` command will also add a migration and a seed:
+To test the modules generated with `addcrud`:
 
-* `packages/server/src/database/migrations/1542808346607_Tomato.js`
-* `packages/server/src/database/seeds/1542808346607_Tomato.js`
+1. Run the Apollo Universal Starter Kit project with `yarn watch`
+2. Follow to the [GraphiQL page]
+3. Run your requests and mutations against the module.
 
 ### Using Optional Parameters with CLI Commands
 
@@ -229,3 +236,5 @@ To view the debug messages when using the CLI, run `cli` with the lowercase `-v`
 yarn cli -v
 yarn cli --verbose
 ```
+
+[graphiql page]: http://localhost:3000/graphiql
