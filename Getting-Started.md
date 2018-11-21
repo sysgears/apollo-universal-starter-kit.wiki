@@ -24,7 +24,7 @@ Follow the links below to read the installation sections you may be interested i
 
 ## Installing and Running Apollo Universal Starter Kit
  
-1. Use Node.js 6.x or higher (Node.js 8.x is recommended).
+1. Use Node.js 6.x or higher (Node.js 10.x is recommended).
 
 2. Clone the stable branch of Apollo Universal Starter Kit.
 
@@ -60,10 +60,59 @@ yarn seed
 yarn watch
 ```
 
-**Note:** If you want to run the project on an Android or iOS device, check out the [Running a React Native App with 
-Expo](#running-a-mobile-app-with-expo) and [Running the Starter Kit in a Mobile Simulator](#running-the-starter-kit-in-a-mobile-simulator) sections.
+After running `yarn watch`, your default browser will automatically open at [http://localhost:3000/](http://localhost:3000/). You can start changing the application code, and the changes will be applied immediately thanks to the live reload. You can also open the app in multiple tabs and test it: Increase the counter or add a new post or comment, and you'll see that all opened tabs are updated simultaneously.
 
-After running `yarn watch`, your default browser will automatically open at [http://localhost:3000/](http://localhost:3000/). You can start changing the application code, and the changes will be applied immediately thanks to live reloading. You can also open the app in multiple tabs and test it: Increase the counter or add a new post or comment, and you'll see that all opened tabs are updated simultaneously.
+**NOTE**: Apollo Universal Starter Kit provides two client-side applications. One application is built with React and runs by default; the other is built with Angular and is disabled by default. 
+
+If you want to develop an Angular application instead of React app with the starter kit, you need to _enable_ the Angular build in the configurations and _disable_ the React build. Also note both Angular and React applications run on the same port; therefore, if you run both applications at the same time, only one application (most likely, React) will be actually running.
+
+1. Open the `packages/client/.spinrc.js` file and set the `build.web.enabled` to `false`. The default value is `true`:
+
+```javascript
+const url = require('url');
+
+const config = {
+  builders: {
+    web: {
+      //...
+      enabled: true // Set to false to disable building the React application
+    },
+    test: {
+      //...
+    }
+  },
+  options: {
+    //...
+  }
+};
+//...
+``` 
+
+2. Open the `packages/client-angular/.spinrc.js` file and set the `build.web.enabled` to true. The default value is `false`:
+
+
+```javascript
+const url = require('url');
+
+const config = {
+  builders: {
+    web: {
+      //...
+      enabled: false // Set to true to enable building the Angular application
+    },
+    test: {
+      //...
+    }
+  },
+  options: {
+    //...
+  }
+};
+//...
+```
+
+**NOTE**: If you want to run the project on an Android or iOS device, check out the [Running a React Native App with 
+Expo](#running-a-mobile-app-with-expo) and [Running the Starter Kit in a Mobile Simulator](#running-the-starter-kit-in-a-mobile-simulator) sections.
 
 ## Running a Mobile App with Expo
 
