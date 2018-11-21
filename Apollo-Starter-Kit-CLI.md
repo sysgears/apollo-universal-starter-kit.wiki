@@ -172,6 +172,11 @@ Additionally, all the module files implement the CRUD functionality. To try out 
 `addcrud`, just run the Apollo Universal Starter Kit project with `yarn watch`, follow to GraphiQL, and run your 
 requests or mutations against the module.
 
+Besides generating the actual module files, the `addcrud` command will also add a migration and a seed:
+
+* `packages/server/src/database/migrations/1542808346607_Tomato.js`
+* `packages/server/src/database/seeds/1542808346607_Tomato.js`
+
 ### Using Optional Parameters with CLI Commands
 
 You can pass an optional parameter to the `addmodule` and `deletemodule` commands (not to `addcrud`). If you want to 
