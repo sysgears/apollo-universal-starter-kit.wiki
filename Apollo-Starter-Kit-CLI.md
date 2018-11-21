@@ -1,58 +1,197 @@
 # Apollo Universal Starter Kit CLI
 
-Apollo Universal Starter Kit encourages modularizing your application. It's best to design each feature as a decoupled module to make sure that deleting a feature module won't affect the application. 
+We encourage you to modularize your Apollo Universal Starter Kit-based applications. It's best to design each 
+application module as a decoupled chunk of functionality to make sure that deleting this module won't affect the other parts of the application. 
 
-To help you create and delete new modules, the starter kit comes with a Command Line Interface (CLI).
+To help you create and delete new application modules, the starter kit comes with a custom Command Line Interface (CLI).
 
 You can view the help guide on using the CLI with by running:
 
-```
-cd apollo-universal-starter-kit
+```bash
 yarn cli
 ```
 
-In the command line, you'll see suggestions how to use the CLI, what commands are available, and what optional parameters you can pass to commands.
+In the command line, you'll see how to use the CLI, the available commands, and the optional parameters, which you can 
+pass to the commands:
 
-## Scaffolding Feature Modules with a Custom CLI
+```bash
+yarn cli
 
-### Basic Scaffolding of a Feature Module
+$ node tools/cli
 
-You can do basic scaffolding of a feature module using the following command:
+   cli 1.0.0 - Full info: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Apollo-Starter-Kit-CLI
+
+   USAGE
+
+     cli <command> [options]
+
+   COMMANDS
+
+     addmodule <moduleName> [location]                  Create a new Module.
+     addcrud <moduleName> [location] [tablePrefix]      Create a new Module with CRUD
+     deletemodule <moduleName> [location]               Delete a Module
+     help <command>                                     Display help for a specific command
+
+   GLOBAL OPTIONS
+
+     -h, --help         Display help                                      
+     -V, --version      Display version                                   
+     --no-color         Disable colors                                    
+     --quiet            Quiet mode - only displays warn and error messages
+     -v, --verbose      Verbose mode - will also output debug messages    
+
+Done in 0.94s.
+```
+
+## Basic Scaffolding with `addmodule`
+
+You can generate a feature module using the following command:
+
+```bash
+yarn cli addmodule Cucumber
+```
+
+The `addmodule` command will create all the files for a new application module `Cucumber` for both the client and the 
+server applications. Note that `addmodule` (unlike [`addcrud`](#creating-crud-modules-with-addcrud)) only creates 
+_empty files without the actual implementation_ of the CREATE, READ, UPDATE, and DELETE (CRUD) functionality.
+
+You'll see the following output after the generation of the module is completed:
+
+```bash
+# The output
+yarn run v1.9.4
+$ node tools/cli addmodule Cucumber
+Copying client files…
+✔ The client files have been copied!
+✔ Module for client successfully created!
+Copying server files…
+✔ The server files have been copied!
+✔ Module for server successfully created!
+Done in 11.15s.
+```
+
+The CLI will generate the following files for the server under the directory `packages/server/src/modules/Cucumber/`:
 
 ```
-yarn cli addmodule <moduleName> <parameter>
+Cucumber in packages/server/src/modules/Cucumber
+├── __tests__
+    └── Cucumber.spec.ts           # a simple test
+├── index.ts                       # a basic file with imported schema, resolvers, and global Feature
+├── resolvers.ts                   # a GraphQL resolver
+├── schema.graphql                 # a GraphQL schema
+└── sql.ts                         # a Knex connector
 ```
 
-The `addmodule` command will create all the files for a new feature module `moduleName`.
-
-You can also pass an optional parameter `client` or `server`. If you want to generate only a client-side or a server-side module, pass the parameter `client` or `server` respectively.If no parameter was passed, the CLI will create modules for both the server and the client.  
-
-The following command will generate only a client-side module `UserProfile`:
+The CLI will generate the following files for the client under the directory `packages/client/src/modules/Cucumber/`:
 
 ```
-yarn cli addmodule UserProfile client
+Cucumber in packages/client/src/modules/Cucumber/
+├── __tests__
+    └── Cucumber.spec.ts                 # a simple test
+├── components                           # basic components for the React Native app and for web app
+    ├── CucumberView.native.tsx          # a basic React Native View component
+    └── CucumberView.tsx                 # a basic web application View component
+├── containers                           # stores containers for the Cucumber
+    └── Cucumber.tsx                     # a basic container for CucumberView component
+├── graphql                              # stores GraphQL queris
+    └── CucumberQuery.graphql            # a basic GraphQL query for Cucumber
+├── locales                              # default localizations
+    ├── en                               # English localization
+        └── translations.json            # JSON with English translations
+    └── ru                               # Russian localization
+        └── translations.json            # JSON with Russian translations
+    └── index.js                         # a utility JavaScript file    
+├── index.native.tsx                     # a default React Native app file
+└── index.tsx                            # a default web application file
 ```
 
-Similarly, you can generate only a server-side module with `yarn cli addmodule UserProfile server`.
-
-The client-side modules are generated into the `packages/client/src/modules/moduleName/` directory, and the server-side modules are created under `packages/server/src/modules/moduleName/`. 
-
-### Deleting an Existing Module
+## Deleting Features with `deletemodule`
 
 If you need to delete an existing module, run:
 
 ```bash
-yarn cli deletemodule <moduleName> <parameter>
+yarn cli deletemodule <moduleName>
 ```
 
-Using an optional parameter, you can specify either `client` or `server` to delete only a client-side or server-side 
-module respectively.
+You'll see the following confirmation in the command line:
 
-**NOTE**: If you're going to remove all the demo modules, you should still leave at least one module on the server side. If you remove all the modules before creating a new module, you'll get an error `TypeError: Cannot read property 'schema' of undefined` on the server.
+```bash
+yarn run v1.9.4
+$ node tools/cli deletemodule Carrot
+Deleting client files…
+✔ Module for client successfully deleted!
+Deleting server files…
+✔ Module for server successfully deleted!
+Done in 3.89s.
+```
 
-## Running the CLI with Various Options
+You can use this command to delete any standard module that Apollo Universal Starter Kit comes with.
 
-* If you want to see the CLI help, you can run one of the following commands:
+## Creating CRUD Modules with `addcrud`
+
+The `addcrud` command is similar to `addmodule` in that it also generates application module. But there are two key differences: 
+
+* `addcrud` only generates the files for the **server** application
+* `addcrud` adds files with the implemented functionality for CRUD operations
+
+Create your module with `addcrud` this way:
+
+```bash
+yarn cli addcrud Tomato
+```
+
+You'll see the following output in the command line:
+
+```bash
+$ node tools/cli addcrud Tomato
+Copying server files…
+✔ The server files have been copied!
+Copying database files...
+✔ The database files have been copied!
+✔ Module for server successfully created!
+Done in 1.86s.
+```
+
+`addcrud` creates the following files for the new server module under `packages/server/src/modules/Tomato`:
+
+```
+Tomato in packages/server/src/modules/Tomato
+├── __tests__
+    └── Tomato.spec.ts          # a simple test
+├── index.ts                    # a basic file with imported schema, resolvers, and global Feature
+├── resolvers.ts                # a GraphQL resolver
+├── schema.graphql              # a GraphQL schema
+├── schema.js                   # a Domain Schema schema object
+└── sql.ts                      # a Knex connector
+```
+
+As you can see, the structure of this server module is very similar to the module structure generated by 
+[`addmodule`](#basic-scaffolding-with-addmodule). The only difference is the new file `schema.js`, which contains an automatically generated schema to run CRUD operations against the database using Knex.js.
+
+Additionally, all the module files implement the CRUD functionality. To try out your newly created module with 
+`addcrud`, just run the Apollo Universal Starter Kit project with `yarn watch`, follow to GraphiQL, and run your 
+requests or mutations against the module.
+
+### Using Optional Parameters with CLI Commands
+
+You can pass an optional parameter to the `addmodule` and `deletemodule` commands (not to `addcrud`). If you want to 
+generate only a client-side or only a server-side module, pass the parameter `client` or `server` respectively when 
+running the command.
+
+For example, the following command will generate the module `Carrot` only for the client-side React application:
+
+```bash
+yarn cli addmodule Carrot client
+```
+
+Similarly, you can generate only a server-side module with `yarn cli addmodule Carrot server`.
+
+Using such options with `deletemodule` will delete the module on the client or server depending on what you passed as a
+parameter.
+
+## Running CLI with Options (Flags)
+
+To see the CLI help, run one of the following commands:
 
 ```bash
 yarn cli
@@ -60,26 +199,26 @@ yarn cli -h
 yarn cli --help
 ```
 
-* To view the current CLI version, run `yarn cli` with `-V` or `--version` parameter:
+To view the current CLI version, run `yarn cli` with capitalized `-V` or `--version` parameter:
 
 ```bash
 yarn cli -V
 yarn cli --version
 ```
 
-* The output generated by the CLI is colored by default. You can turn off the colors by running:
+The output generated by the CLI is colored by default. You can turn off the colors by running the CLI with `--no-color`:
 
 ```bash
 yarn cli --no-color
 ```
 
-* To view only warning and error messages when the CLI is working, run:
+To hide warnings and error messages when you're using the CLI, run the CLI with the `--quiet` option:
 
 ```bash
 yarn cli --quiet
 ```
 
-* If you want to view the debug messages when using the CLI, run:
+To view the debug messages when using the CLI, run `cli` with the lowercase `-v` or `--verbose` option:
 
 ```bash
 yarn cli -v
