@@ -129,7 +129,7 @@ You can use this command to delete any standard module that Apollo Universal Sta
 
 ## Creating CRUD Modules with `addcrud`
 
-The `addcrud` command is similar to `addmodule` in that it also generates application module. But there are two key differences: 
+The `addcrud` command is similar to `addmodule` in that it also generates application modules. But there are two key differences: 
 
 * `addcrud` only generates the files for the **server** application
 * `addcrud` adds files with the implemented functionality for CRUD operations
