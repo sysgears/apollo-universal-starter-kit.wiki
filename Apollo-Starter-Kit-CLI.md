@@ -179,11 +179,6 @@ packages/server/src/modules/Order
 └── sql.ts                      # a Knex connector
 ```
 
-The created files for the Order module:
-
-* `resolvers`, contain the GraphQL queries to get an order, a list of orders, or a paginated result with orders.
-* `schema.js`, contains a schema generated with [Domain Schema] (to create, update, and sort items)
-
 The `addcrud` command also adds a migration and a seed in the `packages/server/src/database/migrations/` and 
 `packages/server/src/database/seeds` directories respectively:
 
