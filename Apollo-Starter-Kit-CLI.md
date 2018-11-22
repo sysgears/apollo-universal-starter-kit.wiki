@@ -143,9 +143,10 @@ more than just creates a module template you can use to build new functionality 
 * It generates all the application module files, including the following key files:
   * A **GraphQL schema**, provides automatically generated GraphQL types and fields for each kind of operation you can
   perform on the newly created module
-  * A **domain schema**, contains all the fields for new entity
+  * A **domain schema**, implements the pattern for corporate applications [Domain Schema]
   * **Resolvers**, contain the queries, mutations, and subscriptions to perform all kinds of CRUD operations on the 
   entity
+* It creates `sql.ts` to provide the methods to query the database
 * It creates the migrations (adds new tables) and seeds (adds the sample data) for the new entity you create
 
 The key difference between `addcrud` and [`addmodule`](#basic-scaffolding-with-addmodule) is that with `addcrud` you get
@@ -255,3 +256,4 @@ yarn cli --verbose
 ```
 
 [graphiql page]: http://localhost:3000/graphiql
+[domain schema]: https://github.com/sysgears/domain-schema
