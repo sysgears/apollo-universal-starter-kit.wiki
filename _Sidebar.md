@@ -1,4 +1,4 @@
-## Apollo Universal Starter Kit Documentation
+## General Documentation
 
 * [Getting Started]
 * [Yarn Scripts]
@@ -17,7 +17,7 @@
 
 * [Command Line Interface]
 
-## Frequently Asked Questions
+## FAQ
 
 * [Frequently Asked Questions]
 
@@ -36,6 +36,6 @@
 [stripe subscription]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/modules/stripeSubscription.md
 [mobile chat]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/modules/mobileChat.md
 [command line interface]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/tools/cli.md
-[frequently asked questions]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/faq.md
+[faq]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/faq.md
 [features]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/archive/features.md
 [resolvers]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/archive/resolvers.md
