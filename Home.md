@@ -24,7 +24,7 @@ To learn more about Apollo Universal Starter Kit features, consult the [Features
 [redux]: http://redux.js.org
 [react native]: https://facebook.github.io/react-native/
 [expo]: https://expo.io/
-[knex]: http://knexjs.org
+[knex.js]: http://knexjs.org
 [node.js]: https://nodejs.org
 [express]: http://expressjs.com
 [typescript]: https://www.typescriptlang.org/
