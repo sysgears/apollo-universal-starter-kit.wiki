@@ -20,7 +20,7 @@ To learn more about Apollo Universal Starter Kit features, consult the [Features
 [apollo]: http://www.apollostack.com
 [graphql]: http://graphql.org
 [jwt]: https://jwt.io
-[react 16]: https://reactjs.org/
+[react]: https://reactjs.org/
 [redux]: http://redux.js.org
 [react native]: https://facebook.github.io/react-native/
 [expo]: https://expo.io/
