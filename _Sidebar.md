@@ -7,6 +7,7 @@
 * [Writing Code]
 * [Features and Modules]
 * [Running on Docker]
+* [Important Links & Demo]
 
 ## Modules
 
@@ -33,6 +34,7 @@
 [writing code]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/writingCode.md
 [features and modules]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/featuresAndModules.md
 [running on docker]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/docker.md
+[important links & demo]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Important-Links-&-Demo
 [stripe subscription]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/modules/stripeSubscription.md
 [mobile chat]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/modules/mobileChat.md
 [command line interface]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/tools/cli.md
