@@ -10,4 +10,4 @@
 [demo section in readme.md]: https://github.com/sysgears/apollo-universal-starter-kit#demo
 [demo application deployed on heroku]: https://apollo-universal-starter-kit.herokuapp.com
 [demo react native app deployed on expo]: https://expo.io/@sysgears/apollo-universal-starter-kit
-[apollo universal starter kit documentation]
+[apollo universal starter kit documentation]: https://github.com/sysgears/apollo-universal-starter-kit/tree/master/docs
