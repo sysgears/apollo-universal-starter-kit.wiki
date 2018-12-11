@@ -38,6 +38,6 @@
 [stripe subscription]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/modules/stripeSubscription.md
 [mobile chat]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/modules/mobileChat.md
 [command line interface]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/tools/cli.md
-[faq]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/faq.md
+[frequently asked questions]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/faq.md
 [features]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/archive/features.md
 [resolvers]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/archive/resolvers.md
