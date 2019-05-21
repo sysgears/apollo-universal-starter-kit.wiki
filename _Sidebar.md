@@ -29,19 +29,19 @@
 * [Features]
 * [Resolvers]
 
-[getting started]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/gettingStarted.md
-[yarn scripts]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/yarnScripts.md
-[configuration]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/configuration.md
-[deployment]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/deployment.md
-[writing code]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/writingCode.md
-[features and modules]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/featuresAndModules.md
+[getting started]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/Getting%20Started.md
+[yarn scripts]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/Yarn%20Scripts.md
+[configuration]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/Configuration.md
+[deployment]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/Deployment.md
+[writing code]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/Writing%20Code.md
+[features and modules]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/Features%20and%20Modules.md
 [importing modules]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/Importing%20Modules.md
 [project structure]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/Project%20Structure.md
-[running on docker]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/docker.md
+[running on docker]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/Docker.md
 [important links & demo]: https://github.com/sysgears/apollo-universal-starter-kit/wiki/Important-Links-&-Demo
-[stripe subscription]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/modules/stripeSubscription.md
-[mobile chat]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/modules/mobileChat.md
-[command line interface]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/tools/cli.md
-[frequently asked questions]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/faq.md
-[features]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/archive/features.md
-[resolvers]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/archive/resolvers.md
+[stripe subscription]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/modules/Stripe%20Subscription.md
+[mobile chat]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/modules/Mobile%20Chat.md
+[command line interface]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/tools/CLI.md
+[frequently asked questions]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/FAQ.md
+[features]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/archive/Features.md
+[resolvers]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/archive/Resolvers.md
