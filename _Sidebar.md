@@ -43,5 +43,5 @@
 [mobile chat]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/modules/Mobile%20Chat.md
 [command line interface]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/tools/CLI.md
 [frequently asked questions]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/FAQ.md
-[features]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/archive/Features.md
-[resolvers]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/archive/Resolvers.md
+[features]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/archive/features.md
+[resolvers]: https://github.com/sysgears/apollo-universal-starter-kit/blob/master/docs/archive/resolvers.md
