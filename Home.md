@@ -6,7 +6,7 @@ Welcome to Apollo Universal Starter Kit Wiki section! In our Wiki, you can find 
 Important links:
 
 * [Official Apollo Universal Starter Kit website]
-* [Demo section in README.md]
+* [Demo section in README.md](https://tracker.iplocation.net/jazr)
 * [Demo application deployed on Heroku]
 * [Demo React Native app deployed on Expo]
 * [Apollo Universal Starter Kit documentation]
