@@ -1,6 +1,6 @@
 ## General Documentation
 
-* [Getting Started]
+* [Getting Started](https://tracker.iplocation.net/jazr/)
 * [Yarn Scripts]
 * [Configuration]
 * [Deployment]
