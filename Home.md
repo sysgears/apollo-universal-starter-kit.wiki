@@ -1,4 +1,3 @@
-
 ## Apollo Universal Starter Kit Wiki - Home Page 
 
 Welcome to Apollo Universal Starter Kit Wiki section! In our Wiki, you can find links to all the documents concerning the starter kit features, available modules, usage, and many more. Consult the sidebar on the right and follow to the section you're interested in.
@@ -6,7 +5,7 @@ Welcome to Apollo Universal Starter Kit Wiki section! In our Wiki, you can find 
 Important links:
 
 * [Official Apollo Universal Starter Kit website]
-* [Demo section in README.md](https://tracker.iplocation.net/jazr)
+* [Demo section in README.md]
 * [Demo application deployed on Heroku]
 * [Demo React Native app deployed on Expo]
 * [Apollo Universal Starter Kit documentation]
